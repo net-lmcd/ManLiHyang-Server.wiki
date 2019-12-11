@@ -1,0 +1,36 @@
+### USER
+```sql
+CREATE TABLE user (
+  id int NOT NULL AUTO_INCREMENT,
+  username varchar(50) NOT NULL,
+  email varchar(50) NOT NULL,
+  password varchar(50) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  notice tinyint(1) DEFAULT 0,                   // 글 추천 설정 여부 0 / 1  
+  notice_chat tinyint(1) DEFAULT 0,         // 채팅 가능 여부  0 / 1
+  profile_url varchar(100) DEFAULT NULL,
+  is_blocked tinyint(1) DEFAULT 0,
+  report_cnt int DEFAULT 0,
+  PRIMARY KEY (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```
+
+### BOARD
+```sql
+create table Board (
+id int not null auto_increment,
+writer_id int not null,
+title varchar(30) not null,
+content varchar(255) not null,
+img_url varchar(255),
+likes int not null default 0,
+report_cnt int not null default 0,
+group_id int not null,
+group_seq int not null,
+group_depth int not null,
+created_time timestamp default current_timestamp,
+update_time timestamp default current_timestamp,
+primary key(id),
+foreign key(writer_id) REFERENCES user(id) ON UPDATE CASCADE ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```

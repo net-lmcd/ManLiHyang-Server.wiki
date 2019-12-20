@@ -9,3 +9,7 @@
 
 7. 아이디 중복 검사                GET /users/{userid}/confirm
 8. 유저 정보 조회                  GET /users/{userid}
+
+
+- USER 식별자 추가 usn
+- userid를 usn으로 

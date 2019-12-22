@@ -1,3 +1,6 @@
+## 식별자
+USER의 식별자는 Randomly Generated 되어진 UUID이며 이를 "usn" 이라 칭한다. (ex. e4cb6892-4184-4b41-a784-a06e70746ae2)
+
 1. 유저 가입, **POST /users**
 
 param | type | 상세 

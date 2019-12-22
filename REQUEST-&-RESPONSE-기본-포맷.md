@@ -79,9 +79,11 @@ public class ResponseData<T> {
 ```
 
 ### RESPONSE EXAMPLE 
+```
 {
     "timestamp": 1577020382617,
     "service_code": 1000,
     "message": "유저 생성에 실패하였습니다."
 }
+```
  

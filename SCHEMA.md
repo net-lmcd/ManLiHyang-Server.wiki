@@ -1,19 +1,22 @@
 ### USER
 ```sql
-CREATE TABLE user (
-  id int NOT NULL AUTO_INCREMENT,
-  username varchar(50) NOT NULL,
-  email varchar(50) NOT NULL,
-  password varchar(50) NOT NULL,
-  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-  notice tinyint(1) DEFAULT 0,                   // 글 추천 설정 여부 0 / 1  
-  notice_chat tinyint(1) DEFAULT 0,         // 채팅 가능 여부  0 / 1
-  profile_url varchar(100) DEFAULT NULL,
-  is_blocked tinyint(1) DEFAULT 0,
-  report_cnt int DEFAULT 0,
-  PRIMARY KEY (id)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8;
-```
+CREATE TABLE `user` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `usn` varchar(50) NOT NULL,
+  `username` varchar(50) NOT NULL,
+  `email` varchar(50) NOT NULL,
+  `password` varchar(50) NOT NULL,
+  `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+  `notice` tinyint(1) DEFAULT '0',  // 글 추천 설정 여부 0 / 1  
+  `notice_chat` tinyint(1) DEFAULT '0',  // 채팅 가능 여부  0 / 1
+  `profile_url` varchar(100) DEFAULT NULL,
+  `is_blocked` tinyint(1) DEFAULT '0',
+  `report_cnt` int(11) DEFAULT '0',
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `email` (`email`),
+  KEY `usn` (`usn`)
+) ENGINE=InnoDB AUTO_INCREMENT=23 DEFAULT CHARSET=utf8 |
+
 
 ### BOARD
 ```sql

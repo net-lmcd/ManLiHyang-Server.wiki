@@ -16,7 +16,7 @@ CREATE TABLE `user` (
   UNIQUE KEY `email` (`email`),
   KEY `usn` (`usn`)
 ) ENGINE=InnoDB AUTO_INCREMENT=23 DEFAULT CHARSET=utf8 |
-
+```
 
 ### BOARD
 ```sql

@@ -8,7 +8,7 @@ password | String | 8글자 이상, 24글자 이내
 notice | int | 알림 설정 여부 (0 : off, 1 : on)
 notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 
-### REQUSET EXAMPLE 
+### REQUST EXAMPLE 
 ```
 {
 	"username": "이름",
@@ -19,6 +19,25 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 }
 ```
 
+### RESPONSE 
+
+**정상, status code 200**
+```
+{
+    "timestamp": 0,
+    "service_code": 1000,
+    "message": "정상처리 되었습니다."
+}
+```
+
+**실패, status code 500** 
+```
+{
+    "timestamp": 0,
+    "service_code": 1000,
+    "message": "유저 생성에 실패하였습니다."
+}
+```
 
 2. 유저 탈퇴                       DELETE /users/{userid}
 3. 유저 정보 수정                  PUT /users/{userid}

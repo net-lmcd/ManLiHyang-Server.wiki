@@ -8,7 +8,7 @@ password | String | 8글자 이상, 24글자 이내
 notice | int | 알림 설정 여부 (0 : off, 1 : on)
 notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 
-### REQUST EXAMPLE 
+### REQUEST EXAMPLE 
 ```
 {
 	"username": "이름",

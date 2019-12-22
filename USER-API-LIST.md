@@ -3,6 +3,8 @@ USER의 식별자는 Randomly Generated 되어진 UUID이며 이를 "usn" 이라
 
 1. 유저 가입, **POST /users**
 
+## REQUEST
+
 param | type | 상세 
 -----|------|-------
 username | String | 유저명 (닉네임), 2글자 ~ 16글자 
@@ -11,7 +13,7 @@ password | String | 8글자 이상, 24글자 이내
 notice | int | 알림 설정 여부 (0 : off, 1 : on)
 notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 
-### REQUEST EXAMPLE 
+## REQUEST EXAMPLE 
 ```
 {
 	"username": "이름",
@@ -22,9 +24,13 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 }
 ```
 
-### RESPONSE 
+## RESPONSE 
 
-**정상, status code 200**
+### 정상, status code [201, created] 
+
+**Http Header**
+- Location: http://localhost:8888/users/{usn} 
+  (Location에 담긴 url을 통해 조회 가능)
 ```
 {
     "timestamp": 1577020382617,
@@ -33,7 +39,7 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 }
 ```
 
-**실패, status code 500** 
+### 실패, status code [500, Internal Server Error]
 ```
 {
     "timestamp": 1577020382617,

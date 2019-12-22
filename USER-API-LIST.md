@@ -27,7 +27,7 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 **정상, status code 200**
 ```
 {
-    "timestamp": 0,
+    "timestamp": 1577020382617,
     "service_code": 1000,
     "message": "정상처리 되었습니다."
 }
@@ -36,7 +36,7 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 **실패, status code 500** 
 ```
 {
-    "timestamp": 0,
+    "timestamp": 1577020382617,
     "service_code": 1000,
     "message": "유저 생성에 실패하였습니다."
 }

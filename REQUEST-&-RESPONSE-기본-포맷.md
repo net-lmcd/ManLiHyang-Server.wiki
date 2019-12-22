@@ -16,22 +16,23 @@ src/main/java/com/project/manlihyang/util/AppConst.java 에서 확인
 ## REQUEST 기본 FORMAT 
 
 ```java
-@JsonInclude(JsonInclude.Include.NON_NULL)
+@JsonInclude(JsonInclude.Include.NON_EMPTY)
 public class RequestData {
     /**
      * SERVICE CODE - AppConst.[SERVICE_NAME]
      */
-    @NotBlank
     @JsonProperty("service_code")
+    @JsonInclude(JsonInclude.Include.NON_DEFAULT)
     private int serviceCode;
     /**
      * USER 식별자, randomly generated UUID
      */
     @JsonProperty("usn")
-    private long usn;
+    private String usn;
     /**
      * EMAIL
      */
+    @Email
     @JsonProperty("email")
     private String email;
     /**
@@ -52,7 +53,7 @@ src/main/java/com/project/manlihyang/common/RequesetData 에서 확인
 ## RESPONSE 기본 FORMAT
 
 ```java
-@JsonInclude(JsonInclude.Include.NON_NULL)
+@JsonInclude(JsonInclude.Include.NON_EMPTY)
 public class ResponseData<T> {
     /**
      * TIMESTAMP

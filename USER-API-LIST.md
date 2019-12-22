@@ -1,4 +1,25 @@
-1. 유저 가입                       POST /users
+1. 유저 가입, **POST /users**
+
+param | type | 상세 
+-----|------|-------
+username | String | 유저명 (닉네임), 2글자 ~ 16글자 
+email | String | E-Mail Format, 50자 이내 
+password | String | 8글자 이상, 24글자 이내 
+notice | int | 알림 설정 여부 (0 : off, 1 : on)
+notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
+
+### REQUSET EXAMPLE 
+```
+{
+	"username": "이름",
+	"email": "smean.lee@naver.com",
+	"password": "password,
+	"notice": 0,
+	"notice_chat" : 0
+}
+```
+
+
 2. 유저 탈퇴                       DELETE /users/{userid}
 3. 유저 정보 수정                  PUT /users/{userid}
 4. 유저 비밀번호 변경              PUT /users/password

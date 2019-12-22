@@ -27,7 +27,6 @@ public class RequestData {
     /**
      * USER 식별자, randomly generated UUID
      */
-    @NotBlank
     @JsonProperty("usn")
     private long usn;
     /**

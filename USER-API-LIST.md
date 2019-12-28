@@ -1,7 +1,7 @@
 ## 식별자
 USER의 식별자는 Randomly Generated 되어진 UUID이며 이를 "usn" 이라 칭한다. (ex. e4cb6892-4184-4b41-a784-a06e70746ae2)
 
-1. 유저 가입, **POST /users**
+1. 유저 가입, **POST /users/{service-code}/**
 
 ## REQUEST
 
@@ -29,7 +29,7 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 ### 정상, status code [201, created] 
 
 **Http Header**
-- Location: http://localhost:8888/users/{usn} 
+- Location: http://localhost:8888/users/{service-code}/{usn} 
   (Location에 담긴 url을 통해 조회 가능)
 ```
 {
@@ -48,17 +48,17 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 }
 ```
 
-2. 유저 탈퇴                      , **DELETE /users/{usn}**
+2. 유저 탈퇴                      , **DELETE /users/{service-code}/{usn}**
 
-3. 유저 정보 수정                  PUT /users/{usn}
-4. 유저 비밀번호 변경              PUT /users/password
-5. 아이디 찾기                     GET /users/{usn}/id
-6. 비밀번호 찾기                   GET /users/{usn}/password
+3. 유저 정보 수정                  PUT /users/{service-code}/{usn}
+4. 유저 비밀번호 변경              PUT /users/{service-code}/password
+5. 아이디 찾기                     GET /users/{service-code}/{usn}/id
+6. 비밀번호 찾기                   GET /users/{service-code}/{usn}/password
    (바로 변경 or 랜덤 생성 비번) &nbsp;
 - 아이디 및 비밀번호 본인인증.. 
 
-7. email 중복 검사                GET /users/{usn}/{email}/confirm
-8. 유저 정보 조회                  GET /users/{usn}
+7. email 중복 검사                GET /users/{service-code}/{usn}/{email}/confirm
+8. 유저 정보 조회                  GET /users/{service-code}/{usn}
 
 
 - USER 식별자 추가 usn

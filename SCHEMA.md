@@ -36,7 +36,8 @@ primary key(id),
 foreign key(writer_id) REFERENCES user(id) ON UPDATE CASCADE ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
-###likes
+### LIKES
+```sql
 create table likes (
 id int not null auto_increment,
 board_id int not null,
@@ -45,3 +46,4 @@ primary key(id),
 foreign key(board_id) REFERENCES board(id) ON UPDATE CASCADE ON
 DELETE CASCADE,
 foreign key(liker_id) REFERENCES user(id) ON UPDATE CASCADE ON DELETE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```

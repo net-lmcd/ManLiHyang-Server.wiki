@@ -26,7 +26,6 @@ writer_id int not null,
 title varchar(30) not null,
 content varchar(255) not null,
 img_url varchar(255),
-likes int not null default 0,
 report_cnt int not null default 0,
 group_id int not null,
 group_seq int not null,
@@ -37,3 +36,12 @@ primary key(id),
 foreign key(writer_id) REFERENCES user(id) ON UPDATE CASCADE ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
+###likes
+create table likes (
+id int not null auto_increment,
+board_id int not null,
+liker_id int not null,
+primary key(id),
+foreign key(board_id) REFERENCES board(id) ON UPDATE CASCADE ON
+DELETE CASCADE,
+foreign key(liker_id) REFERENCES user(id) ON UPDATE CASCADE ON DELETE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8;

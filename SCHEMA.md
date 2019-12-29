@@ -28,7 +28,6 @@ title varchar(30) not null,
 content varchar(255) not null,
 img_url varchar(255),
 report_cnt int not null default 0,
-parent_id int not null, // 해당 댓글에서 자신의 부모 댓글 확인
 group_id varchar(50) not null, // 게시물 그룹 ( 같은 게시물의 댓글이면 같은 group_id를 갖음 )
 group_seq int not null, // 게시물 댓글에서의 순서
 group_depth int not null, // 게시물 댓글에서의 들여쓰기

@@ -42,10 +42,10 @@ foreign key(writer_id) REFERENCES user(usn) ON UPDATE CASCADE ON DELETE CASCADE
 ```sql
 create table likes (
 id int not null auto_increment,
-board_id int not null,
-liker_id int not null,
+board_id varchar(50) not null,
+liker_id varchar(50) not null,
 primary key(id),
-foreign key(board_id) REFERENCES board(id) ON UPDATE CASCADE ON
+foreign key(board_id) REFERENCES board(bsn) ON UPDATE CASCADE ON
 DELETE CASCADE,
-foreign key(liker_id) REFERENCES user(id) ON UPDATE CASCADE ON DELETE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+foreign key(liker_id) REFERENCES user(usn) ON UPDATE CASCADE ON DELETE CASCADE) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```

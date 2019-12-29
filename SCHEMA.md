@@ -20,9 +20,10 @@ CREATE TABLE `user` (
 
 ### BOARD
 ```sql
-create table Board (
+create table board (
 id int not null auto_increment,
-writer_id int not null,
+bsn varchar(50) not null,
+writer_id varchar(50) not null,
 title varchar(30) not null,
 content varchar(255) not null,
 img_url varchar(255),
@@ -31,9 +32,10 @@ group_id int not null,
 group_seq int not null,
 group_depth int not null,
 created_time timestamp default current_timestamp,
-update_time timestamp default current_timestamp,
+updated_time timestamp default current_timestamp,
 primary key(id),
-foreign key(writer_id) REFERENCES user(id) ON UPDATE CASCADE ON DELETE CASCADE
+INDEX(bsn(50)),
+foreign key(writer_id) REFERENCES user(usn) ON UPDATE CASCADE ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 ### LIKES

@@ -7,11 +7,12 @@ Board의 식별자는 Randomly Generated 되어진 UUID이며 이를 "bsn" 이�
 
 param | type | 상세 
 -----|------|-------
-username | String | 유저명 (닉네임), 2글자 ~ 16글자 
-email | String | E-Mail Format, 50자 이내 
-password | String | 8글자 이상, 24글자 이내 
-notice | int | 알림 설정 여부 (0 : off, 1 : on)
-notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
+writer_id | String | 글 작성자 아이디 (usn),
+title | String | 글 제목, 50자 이내 
+content | String | 글 내용 255글자 이내
+img_url | String | 책 이미지 url
+group_seq | int | 게시물 댓글에서 순서를 위한 변수
+group_depth | int | 게시물 댓글의 들여쓰기를 위한 변수
 
 ## REQUEST EXAMPLE 
 ```
@@ -22,8 +23,6 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 	"img_url": "http://imgs",
 	"group_seq" : 0,
         "group_depth" : 0,
-        "created_time": "2019-12-29 16:09:00"
-        "created_time": "2019-12-29 16:10:00"
 }
 ```
 

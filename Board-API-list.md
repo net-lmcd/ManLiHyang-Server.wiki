@@ -1,7 +1,7 @@
 ## 식별자
 Board의 식별자는 Randomly Generated 되어진 UUID이며 이를 "bsn" 이라 칭한다. (ex. e4cb6892-4184-4b41-a784-a06e70746ae2)
 
-1. 게시물 생성, **POST /board/{service-code}/**
+1. 게시물 생성, POST /board/{service-code}/
 
 ## REQUEST Body
 
@@ -46,7 +46,7 @@ notce_chat | int | 채팅 on / off  (0 : off, 1 : on)
 }
 ```
 
-2. 게시물 삭제                    DELETE /board/{service-code}/{bsn}
+2. 게시물 삭제                    ,DELETE /board/{service-code}/{bsn}
 3. 게시물 수정                    PUT /board/{service-code}/{bsn}
 4. 게시물 (전체)조회               GET /board/{service-code}
 5. 게시물 상세조회                 GET /board/{service-code}/{bsn}

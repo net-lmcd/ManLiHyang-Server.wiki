@@ -27,6 +27,7 @@ writer_id varchar(50) not null,
 title varchar(30) not null,
 content varchar(255) not null,
 img_url varchar(255),
+img_name varchar(50), // s3에 있는 이미지 file을 지우려면 이름으로 지워야함
 report_cnt int not null default 0,
 is_del char(1) not null default 'N', // 댓글이 삭제됬는지 판별하는 변수
 group_id varchar(50) not null, // 게시물 그룹 ( 같은 게시물의 댓글이면 같은 group_id를 갖음 )

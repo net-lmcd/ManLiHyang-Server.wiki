@@ -10,7 +10,7 @@ param | type | 상세
 writer_id | String | 글 작성자 아이디 (usn),
 title | String | 글 제목, 50자 이내 
 content | String | 글 내용 255글자 이내
-img_url | String | 책 이미지 url
+file | Multipart | 책 이미지 
 group_seq | int | 게시물 댓글에서 순서를 위한 변수
 group_depth | int | 게시물 댓글의 들여쓰기를 위한 변수
 

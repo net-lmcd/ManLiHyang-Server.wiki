@@ -3,7 +3,11 @@ Board의 식별자는 Randomly Generated 되어진 UUID이며 이를 "bsn" 이�
 
 1. 게시물 생성, POST /board/{service-code}/
 
+## REQUEST HEADER
+-- multipart/form-data
+
 ## REQUEST Body
+-- form-data
 
 param | type | 상세 
 -----|------|-------
@@ -21,6 +25,7 @@ group_depth | int | 게시물 댓글의 들여쓰기를 위한 변수
 	"title": "게시물 테스트",
 	"content": "게시물 입니다.!,
 	"img_url": "http://imgs",
+        "file" : 파일 업로드
 	"group_seq" : 0,
         "group_depth" : 0,
 }

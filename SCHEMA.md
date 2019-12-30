@@ -28,7 +28,7 @@ title varchar(30) not null,
 content varchar(255) not null,
 img_url varchar(255),
 report_cnt int not null default 0,
-is_del char(1) not null default 'N',
+is_del char(1) not null default 'N', // 댓글이 삭제됬는지 판별하는 변수
 group_id varchar(50) not null, // 게시물 그룹 ( 같은 게시물의 댓글이면 같은 group_id를 갖음 )
 group_seq int not null, // 게시물 댓글에서의 순서
 group_depth int not null, // 게시물 댓글에서의 들여쓰기

@@ -62,3 +62,7 @@ group_depth | int | 게시물 댓글의 들여쓰기를 위한 변수
 8. 게시물 좋아요 횟수 및 누른 유저 확인                 GET /board/{service-code}/like/{board_id}
 9. 게시물 신고하기                 PUT /board/{service-code}/report/{bsn}/{report_cnt}
  -- report_cnt는 현재 게시물의 신고횟수
+10. 배경 이미지 리스트             GET /board/{service-code}/bg-img
+    - default 배경 이미지 리스트
+11. 책 리스트                    GET /board/{service-code}/book-img
+    - default 책 이미지 리스트

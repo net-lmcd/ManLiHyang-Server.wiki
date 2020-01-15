@@ -26,6 +26,7 @@ bsn varchar(50) not null,
 writer_id varchar(50) not null,
 title varchar(30) not null,
 content varchar(255) not null,
+like_cnt int(11) default 0,
 img_url varchar(255),
 img_name varchar(50), // s3에 있는 이미지 file을 지우려면 이름으로 지워야함
 bg_img_url(255), // 게시물 배경 이미지

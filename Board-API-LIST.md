@@ -69,3 +69,4 @@ group_depth | int | 게시물 댓글의 들여쓰기를 위한 변수
     - default 책 이미지 리스트
 12. 카카오 책 리스트 GET /board/{service-code}/Kakao/book?book_name=토비의 스프링&page=1
     -- Parameter : book_name (책이름), page(검색할 페이지 번호)
+    -- 결과 값으로 나오는 is_end 값이 true일 경우 다음 페이지 조회 가능. false일 경우 마지막 페이지임. (최초에는 page=1로 조회를 하고 다음 페이지를 조회할때는 is_end 값을 보고 조회 가능한지 판별 필요 )

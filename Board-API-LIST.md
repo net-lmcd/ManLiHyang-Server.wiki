@@ -55,10 +55,11 @@ group_depth | int | 게시물 댓글의 들여쓰기를 위한 변수
 3. 게시물 수정                    PUT /board/{service-code}/{bsn}
 4. 게시물 (전체)조회               GET /board/{service-code}
 5. 게시물 상세조회                 GET /board/{service-code}/{bsn}
-6. 게시물 좋아요 누르기             POST /board/{service-code}/like/{board_id}/{liker_id}
+6. 게시물 좋아요 누르기             POST /board/{service-code}/like/{board_id}/{liker_id}/{like_cnt}
  -- board_id 는 bsn, liker_id는 usn을 의미함
+ -- like_cnt는 현재 게시물의 좋아요 갯수
 
-7. 게시물 좋아요 취소               DELETE /board/{service-code}/like/{board_id}/{liker_id}
+7. 게시물 좋아요 취소               DELETE /board/{service-code}/like/{board_id}/{liker_id}/{like_cnt}
 8. 게시물 좋아요 횟수 및 누른 유저 확인                 GET /board/{service-code}/like/{board_id}
 9. 게시물 신고하기                 PUT /board/{service-code}/report/{bsn}/{report_cnt}
  -- report_cnt는 현재 게시물의 신고횟수
@@ -66,3 +67,5 @@ group_depth | int | 게시물 댓글의 들여쓰기를 위한 변수
     - default 배경 이미지 리스트
 11. 책 리스트                    GET /board/{service-code}/book-img
     - default 책 이미지 리스트
+12. 카카오 책 리스트 GET /board/{service-code}/Kakao/book?book_name=토비의 스프링&page=1
+    -- Parameter : book_name (책이름), page(검색할 페이지 번호)
